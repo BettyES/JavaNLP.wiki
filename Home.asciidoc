@@ -6,6 +6,6 @@ The NLP class holds some methods, but can be extended. Thus far, I thought one b
 
 GUI so far:
 Textfield: Enter some text
-get words: get the words of the text separated by  " - "//
+get words: get the words of the text separated by  " - "
 count words: count words
 
